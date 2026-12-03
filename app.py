@@ -702,7 +702,7 @@ st.divider()
 st.subheader("📍 Chennai Bus Stop Map")
 
 # Read bus stop location data
-map_data = pd.read_csv("data/raw/gtfs/stops.txt")
+map_data = pd.read_csv("data/stops.txt")
 
 # Convert coordinates into numeric values
 map_data["stop_lat"] = pd.to_numeric(
